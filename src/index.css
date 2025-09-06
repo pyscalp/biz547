@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #343a40; /* text-text */
+  background-color: #f8f9fa; /* bg-background */
+}
+
+/* Custom active link style for NavLink */
+.nav-link.active {
+  @apply text-primary-dark font-semibold border-b-2 border-primary-dark;
+}
+
+/* Base styles for buttons */
+.btn {
+  @apply px-6 py-3 rounded-lg font-medium transition-all duration-300 ease-in-out flex items-center justify-center gap-2;
+}
+
+/* Primary button variant */
+.btn-primary {
+  @apply bg-primary text-white hover:bg-primary-dark shadow-md;
+}
+
+/* Secondary button variant */
+.btn-secondary {
+  @apply bg-secondary text-white hover:bg-secondary-dark shadow-md;
+}
+
+/* Outline button variant */
+.btn-outline {
+  @apply border border-primary text-primary bg-transparent hover:bg-primary hover:text-white;
+}
+
+/* Form input base style */
+.form-input {
+  @apply w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-light transition-all duration-200;
+}
+
+/* Textarea base style */
+.form-textarea {
+  @apply w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-light transition-all duration-200 resize-y;
+}
